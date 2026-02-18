@@ -1,0 +1,35 @@
+filename,path,file_type,content,source_archive,crawled_at
+readme.txt,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\readme.txt,.txt,"Это файл внутри архива
+С важной информацией",,2026-02-18T18:49:03.370160
+settings.json,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\config\settings.json,.json,"{'name': 'Анна', 'contacts_email': 'anna@mail.ru', 'contacts_phone': '123-456', 'addresses_0_city': 'Москва', 'addresses_0_street': 'Ленина', 'addresses_1_city': 'СПб', 'addresses_1_street': 'Невский'}",,2026-02-18T18:49:03.374317
+settings.json,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\config\settings.json,.json,"{'name': 'Борис', 'contacts_email': 'boris@mail.ru', 'contacts_phone': '789-012', 'addresses_0_city': 'Казань', 'addresses_0_street': 'Баумана'}",,2026-02-18T18:49:03.374336
+table.csv,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\data\table.csv,.csv,"{'id': '1', 'name': 'Иван', 'age': '25', 'date': '2024-01-15'}",,2026-02-18T18:49:07.440545
+table.csv,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\data\table.csv,.csv,"{'id': '2', 'name': 'Мария', 'age': '30', 'date': '2024-02-20'}",,2026-02-18T18:49:07.440580
+table.csv,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\data\table.csv,.csv,"{'id': '3', 'name': 'Петр', 'age': '35', 'date': '2024-03-10'}",,2026-02-18T18:49:07.440599
+test.txt,C:\Users\Alex\AppData\Local\Temp\tmpsaslbap4\files\test.txt,.txt,"Это тестовый текстовый файл.
+Он содержит несколько строк.
+Для проверки извлечения текста.
+Важное слово: КРАУЛЕР
+Дата теста: 2024-03-15
+",,2026-02-18T18:49:11.476241
+cities.xlsx,c:\Users\Alex\sql-learner\test_data\cities.xlsx,.xlsx,"{'city': 'Москва', 'population': 12000000, 'founded': 1147}",,2026-02-18T18:49:11.493264
+cities.xlsx,c:\Users\Alex\sql-learner\test_data\cities.xlsx,.xlsx,"{'city': 'СПб', 'population': 5000000, 'founded': 1703}",,2026-02-18T18:49:11.493285
+cities.xlsx,c:\Users\Alex\sql-learner\test_data\cities.xlsx,.xlsx,"{'city': 'Казань', 'population': 1200000, 'founded': 1005}",,2026-02-18T18:49:11.493296
+nested.json,c:\Users\Alex\sql-learner\test_data\nested.json,.json,"{'name': 'Анна', 'contacts_email': 'anna@mail.ru', 'contacts_phone': '123-456', 'addresses_0_city': 'Москва', 'addresses_0_street': 'Ленина', 'addresses_1_city': 'СПб', 'addresses_1_street': 'Невский'}",,2026-02-18T18:49:15.579756
+nested.json,c:\Users\Alex\sql-learner\test_data\nested.json,.json,"{'name': 'Борис', 'contacts_email': 'boris@mail.ru', 'contacts_phone': '789-012', 'addresses_0_city': 'Казань', 'addresses_0_street': 'Баумана'}",,2026-02-18T18:49:15.579785
+test.csv,c:\Users\Alex\sql-learner\test_data\test.csv,.csv,"{'id': '1', 'name': 'Иван', 'age': '25', 'date': '2024-01-15'}",,2026-02-18T18:49:19.631733
+test.csv,c:\Users\Alex\sql-learner\test_data\test.csv,.csv,"{'id': '2', 'name': 'Мария', 'age': '30', 'date': '2024-02-20'}",,2026-02-18T18:49:19.631759
+test.csv,c:\Users\Alex\sql-learner\test_data\test.csv,.csv,"{'id': '3', 'name': 'Петр', 'age': '35', 'date': '2024-03-10'}",,2026-02-18T18:49:19.631774
+test.json,c:\Users\Alex\sql-learner\test_data\test.json,.json,"{'id': 1, 'product': 'ноутбук', 'price': 75000}",,2026-02-18T18:49:23.665820
+test.json,c:\Users\Alex\sql-learner\test_data\test.json,.json,"{'id': 2, 'product': 'мышка', 'price': 1500}",,2026-02-18T18:49:23.665846
+test.json,c:\Users\Alex\sql-learner\test_data\test.json,.json,"{'id': 3, 'product': 'клавиатура', 'price': 3500}",,2026-02-18T18:49:23.665860
+test.txt,c:\Users\Alex\sql-learner\test_data\test.txt,.txt,"Это тестовый текстовый файл.
+Он содержит несколько строк.
+Для проверки извлечения текста.
+Важное слово: КРАУЛЕР
+Дата теста: 2024-03-15
+",,2026-02-18T18:49:31.748126
+report.txt,c:\Users\Alex\sql-learner\test_data\docs\2024\reports\report.txt,.txt,"Отчет за 2024 год
+Прибыль: 1000000
+Расходы: 750000
+",,2026-02-18T18:49:31.751319
